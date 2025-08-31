@@ -1,0 +1,26 @@
+body {
+  background-color: #f6f6f6;
+  color: #333333;
+  font-family: "Georgia", serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 2rem;
+}
+
+h1 {
+  color: #990100;
+}
+
+#secreto {
+  position: fixed;
+  bottom: 5px;
+  right: 5px;
+  color: transparent; /* invisible */
+  background: none;
+  border: none;
+  font-size: 0.1px;
+  cursor: default;
+}
+#secreto:focus {
+  outline: none;
+}
